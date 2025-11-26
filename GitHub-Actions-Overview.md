@@ -1,7 +1,5 @@
 This page lists the most useful workflows you may want to trigger manually or check regularly (builds, E2E tests, scheduled jobs, automation).
 
-> Click on the Badge to see the overview of all runs.
-
 ---
 
 ## Build & Release
