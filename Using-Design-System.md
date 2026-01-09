@@ -69,12 +69,6 @@ const StyledButton = styled.div`
 // GOOD ✅
 <Button margin={{ left: 8 }}>Hey!</Button>
 
-// BEST ✅ ✅
-import { spacings } from '@trezor/theme';
-...
-<Button margin={{ left: spacings.xs }}>Hey!</Button>
-```
-
 ### Adding new components
 
 - Do not add new components to `@trezor/components` without approval in the [[@suite_usability_feedback](https://satoshilabs.slack.com/archives/C07NNMUBJFN)](https://satoshilabs.slack.com/archives/C07NNMUBJFN) Slack channel
@@ -105,7 +99,7 @@ const Row = styled.div`
 // GOOD ✅
 import { Row } from '@trezor/components';
 ...
-<Row alignItems="space-between" margin={{ top: spacings.xs, bottom: spacings.xxs }}>
+<Row alignItems="space-between" margin={{ top: 8, bottom: 4 }}>
   <div>Hola</div>
   <div>Hey</div>
 </Row>
@@ -113,31 +107,6 @@ import { Row } from '@trezor/components';
 ```
 
 ## Design tokens / CSS
-
-### How to identify legacy stuff
-
-There are many legacy tokens in the app. We are continuously refactoring them but it takes time. In the new functionality, we try to avoid them if possible. You can typically recognize legacy component with following 3 characteristics:
-
-- UPPER CASE syntax
-    - Example: `variables.FONT_SIZE.TINY`
-- it has `legacy` in the name
-    - Example `theme.legacy.TYPE_LIGHT_GREY`
-- IDE shows it’s deprecated (usually it’s strike-through)
-    - Example
-    
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/281043f9-2e6b-41e3-8ba6-efc99b7fde17/91d91576-3ccb-4ec7-8b61-73cb8b6517d6/image.png)
-    
-
-```jsx
-
-// BAD ❌
-font-size: ${variables.FONT_SIZE.TINY};
-color: ${({ theme }) => theme.legacy.TYPE_LIGHT_GREY};
-
-// GOOD ✅
-${typography.label};
-color: ${({ theme }) => theme.textSubdued};
-```
 
 ### Component Colors via `variant`
 
