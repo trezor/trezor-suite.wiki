@@ -4,16 +4,25 @@ DS = design system
 
 ## Storybooks
 
-- Deployed
-    
-    
-    - [https://dev.suite.sldev.cz/components/develop/](https://dev.suite.sldev.cz/components/develop/?path=/story/icons--all-icons)
-    - https://dev.suite.sldev.cz/product-components/develop/
-- Local run
-    - `yarn nx run @trezor/components:storybook`
-        - runs on http://localhost:9003/
-    - `yarn nx run @trezor/product-components:storybook`
-        - runs on http://localhost:9004/
+### Desktop atom components
+
+- basic "lego" blocks / atoms
+- Suite agnostic
+- `yarn nx run @trezor/components:storybook` (runs on http://localhost:9003/)
+- Deployed on: https://dev.suite.sldev.cz/components/develop/
+
+### Desktop product-components
+
+- usually more complex product related components composed by desktop
+- Suite related
+- `yarn nx run @trezor/product-components:storybook` (runs on http://localhost:9004/)
+- Deployed on: https://dev.suite.sldev.cz/product-components/develop/
+
+### Mobile components
+
+- Deployed on: https://dev.suite.sldev.cz/suite-mobile/components/develop/
+
+
 
 ## Components
 
